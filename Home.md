@@ -13,7 +13,7 @@ Your Project Description goes here.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Salvatore Ardisi<br />(<a href="mailto:sa87256p@pace.edu">sa87256p@pace.edu</a>)<br />Scrum Master/Developer<br></td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
@@ -79,7 +79,7 @@ An overview of how you are going to implement this project goes here
 ***
 
 
-## CS691 - Fall 2022 Deliverables
+## CS691 - Spring 2026 Deliverables
 
 
 ### Presentations (Sprint Reviews)
