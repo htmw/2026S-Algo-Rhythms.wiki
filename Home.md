@@ -1,6 +1,13 @@
 # NotifyEngine - Pace University Capstone Project
 
 ***
+<style>
+.markdown-body {
+  max-width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+</style>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
@@ -18,7 +25,6 @@ Your Project Description goes here.
 
 ## Team Members
 
-<div style="display:block; width:calc(100% + 40px); margin-left:-20px; margin-right:-20px;">
 <table style="width:100%; table-layout:fixed; border-collapse:collapse;">
   <tr>
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
@@ -31,7 +37,7 @@ Your Project Description goes here.
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
   </tr>
 </table>
-</div>
+
 
 ***
 
