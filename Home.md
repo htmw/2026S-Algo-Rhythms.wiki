@@ -18,6 +18,7 @@ Your Project Description goes here.
 
 ## Team Members
 
+<div style="width:100%; margin:0; padding:0;">
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
@@ -30,6 +31,7 @@ Your Project Description goes here.
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
   </tr>
 </table>
+</div>
 
 ***
 
