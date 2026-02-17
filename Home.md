@@ -25,9 +25,9 @@ Your Project Description goes here.
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rhythm Patel<br />(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)<br />AI Engineer/Developer<br></td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:student pace email id">student pace email id</a>)<br />AI Engineer/Tester<br></td> 
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
   </tr>
 </table>
 
