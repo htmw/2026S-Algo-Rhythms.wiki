@@ -22,7 +22,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Zeeya Ramani(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Salvatore Ardisi<br />(<a href="mailto:sa87256p@pace.edu">sa87256p@pace.edu</a>)<br />Scrum Master/Developer<br></td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rhythm Patel(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rhythm Patel<br />(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)<br />AI Engineer/Developer<br></td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
