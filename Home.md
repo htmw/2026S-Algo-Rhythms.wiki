@@ -19,7 +19,7 @@ Your Project Description goes here.
 ## Team Members
 
 <div style="width:100%; margin:0; padding:0;">
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%; table-layout:fixed; border-collapse:collapse;">
   <tr>
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Salvatore Ardisi<br />(<a href="mailto:sa87256p@pace.edu">sa87256p@pace.edu</a>)<br />Scrum Master/Developer<br></td>
