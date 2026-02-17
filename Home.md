@@ -18,7 +18,7 @@ Your Project Description goes here.
 
 ## Team Members
 
-<div style="margin-left:-20px; margin-right:-20px;">
+<div style="width:100vw; position:relative; left:50%; right:50%; margin-left:-50vw; margin-right:-50vw;">
 <table style="width:100%; table-layout:fixed; border-collapse:collapse;">
   <tr>
     <td align="center" valign="center" width="33%"><img src="Link to your teammate photo on github" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
