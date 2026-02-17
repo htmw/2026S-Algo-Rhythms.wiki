@@ -1,13 +1,6 @@
 # NotifyEngine - Pace University Capstone Project
 
 ***
-<style>
-.markdown-body {
-  max-width: 100% !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-</style>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
