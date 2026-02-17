@@ -27,7 +27,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center" width="33%"><img src="assets/Dhawal.JPG" width="250"><br />Dhawalshree Mengane<br />(<a href="mailto:dm01845n@pace.edu">dm01845n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
     <td align="center" valign="center" width="33%"><img src="assets/Mohammed.JPG" width="250"><br />Mohammed Nazir Yusif<br />(<a href="mailto:my74768n@pace.edu">my74768n@pace.edu</a>)<br />Security Engineer/ Project Manager<br></td>
-    <td align="center" valign="center" width="33%"><img src="Link to team mate" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
+    <td align="center" valign="center" width="33%"><img src="assets/Krish.png" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
   </tr>
 </table>
 
