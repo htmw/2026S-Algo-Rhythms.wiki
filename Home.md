@@ -22,7 +22,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/Zeeya.png" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
     <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/Salvatore.png" width="250"><br />Salvatore Ardisi<br />(<a href="mailto:sa87256p@pace.edu">sa87256p@pace.edu</a>)<br />Scrum Master/Developer<br></td>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/Rhythm Patel.JPG" width="250"><br />Rhythm Patel<br />(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)<br />AI Engineer/Developer<br></td>
+    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/Rhythm.jpeg" width="250"><br />Rhythm Patel<br />(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)<br />AI Engineer/Developer<br></td>
   </tr>
   <tr>
     <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/Dhawal.JPG" width="250"><br />Dhawalshree Mengane<br />(<a href="mailto:dm01845n@pace.edu">dm01845n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
