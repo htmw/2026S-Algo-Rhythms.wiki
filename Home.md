@@ -3,7 +3,7 @@
 ***
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
+  <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/branding/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
   <h1>NotifyEngine</h1>
   <p><strong>Smart Notification Delivery Service with Adaptive Channel Routing</strong></p>
 </div>
