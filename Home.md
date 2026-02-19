@@ -103,9 +103,9 @@ An overview of how we are going to implement this project
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/Sprint%200%20Presentation.mp4)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+0. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/Sprint%200%20Presentation.mp4)
+<br />0a. [View Sprint 0 Presentation Slides as PDF]()
+<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint]()
 
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -116,6 +116,8 @@ An overview of how we are going to implement this project
 
 [Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
+### Retrospective
+0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/Sprint%200%20Retrospective.mp4)
 
 ***
 
