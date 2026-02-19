@@ -103,7 +103,7 @@ An overview of how we are going to implement this project
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
