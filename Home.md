@@ -105,7 +105,7 @@ An overview of how we are going to implement this project
 ### Presentations (Sprint Reviews)
 0. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/assets/Sprint%200%20Presentation.mp4)
 <br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf)
-<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint]()
+<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
 
 ### Sprint Burndown Charts and Completed Tasks
