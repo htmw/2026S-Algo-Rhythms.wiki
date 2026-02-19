@@ -39,7 +39,7 @@ NotifyEngine is an intelligent notification routing application that learns from
 ## Project Design
 An overview of how we are going to implement this project 
 
-<img src="https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/Gemini_Generated_Image_a6vdy9a6vdy9a6vd.png" width="500"/>
+<img src="https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/images/branding/gemini-generated-logo.png" width="500"/>
 
 
 ***
