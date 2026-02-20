@@ -52,7 +52,7 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
                                          └────────┬──────────┘
                                                   │ HTTP + WebSocket
                                                   ▼
-┌──────────┐    POST     notifications   ┌──────────────────┐     ┌──────────────┐
+┌──────────┐    POST notifications.      ┌──────────────────┐     ┌──────────────┐
 │ Developer│ ──────────────────────────► │  API Server      │────►│ PostgreSQL   │
 │  Client  │ ◄── 202 Accepted.           │  Express + TS    │     │ (Multi-tenant│
 └──────────┘                             └────────┬─────────┘     │  + RLS)      │
