@@ -5,45 +5,119 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/branding/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
   <h1>NotifyEngine</h1>
-  <p><strong>Smart Notification Delivery Service with Adaptive Channel Routing</strong></p>
+  <p><strong>ML-Powered Notification Delivery Service with Adaptive Channel Routing</strong></p>
+  <p>
+    <a href="https://notifyengine.io">Website</a> · 
+    <a href="https://github.com/htmw/2026S-Algo-Rhythms">Repository</a>
+  </p>
 </div>
 
 ---
 
 ## Project Description
 
-NotifyEngine is an intelligent notification routing application that learns from user behavior to automatically choose the best channel for each message, whether that’s SMS, email, push, or in‑app delivery. Designed for developers and product teams sending high‑volume notifications, it acts like a recommendation engine for how to reach users most effectively. Unlike static notification tools like Courier, Knock, or Novu that rely on fixed rules, and enterprise platforms like Braze or MoEngage that are costly and not truly developer‑first, NotifyEngine offers a simple, ML‑powered API with per‑user channel selection that continuously improves with every notification sent. The result is higher engagement rates, lower SMS spend, fewer failed or missed notifications during provider outages, and significantly less engineering effort spent maintaining complex routing rules and multiple integrations.
-[Project Description-PDF](assets/Project%20Description.pdf) | [Click here to download the Word Document](assets/Project%20Description.docx)
+NotifyEngine is an intelligent notification routing service that learns from user behavior to automatically choose the best delivery channel (email, SMS, push, or in‑app) for every message. Designed for developers and product teams sending high‑volume notifications, it replaces static routing rules with an XGBoost ML model that adapts per‑user in real time.
 
+Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority rules, and enterprise platforms like Braze or MoEngage that cost $50K+/year and aren't developer-first, NotifyEngine offers a simple API with per‑user ML routing that continuously improves with every notification sent.
 
-
-<img src="https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/images/branding/project-description.png" width="500"/>
+**Key outcomes:** Higher engagement rates, lower SMS spending, circuit breaker during provider outages, and no manual routing logic to maintain.
 
 ***
 
 ## Team Members
 
-<table style="width:100%; table-layout:fixed; border-collapse:collapse;">
+<div align="center">
+<table>
   <tr>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Zeeya.png" width="250"><br />Zeeya Ramani<br />(<a href="mailto:zr57174n@pace.edu">zr57174n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250"><br />Salvatore Ardisi<br />(<a href="mailto:sa87256p@pace.edu">sa87256p@pace.edu</a>)<br />Scrum Master/Developer<br></td>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpg" width="250"><br />Rhythm Patel<br />(<a href="mailto:rp31778n@pace.edu">rp31778n@pace.edu</a>)<br />AI Engineer/Developer<br></td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Zeeya.png" width="250"><br /><strong>Zeeya Ramani</strong><br />Data Analyst / Developer</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250"><br /><strong>Salvatore Ardisi</strong><br />Scrum Master / Developer</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpg" width="250"><br /><strong>Rhythm Patel</strong><br />AI Engineer / Developer</td>
   </tr>
   <tr>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Dhawal.jpg" width="250"><br />Dhawalshree Mengane<br />(<a href="mailto:dm01845n@pace.edu">dm01845n@pace.edu</a>)<br />Data Analyst/Developer<br></td>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Mohammed.jpg" width="250"><br />Mohammed Nazir Yusif<br />(<a href="mailto:my74768n@pace.edu">my74768n@pace.edu</a>)<br />Security Engineer/ Project Manager<br></td>
-    <td align="center" valign="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Krish.png" width="250"><br />Krish Dhorajiya<br />(<a href="mailto:kd77465n@pace.edu">kd77465n@pace.edu</a>)<br />AI Engineer/Tester<br></td> 
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Dhawal.jpg" width="250"><br /><strong>Dhawalshree Mengane</strong><br />Data Analyst / Developer</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Mohammed.jpg" width="250"><br /><strong>Mohammed Nazir Yusif</strong><br />Security Engineer / PM</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Krish.png" width="250"><br /><strong>Krish Dhorajiya</strong><br />AI Engineer / Tester</td>
   </tr>
 </table>
-
+</div>
 
 ***
 
-## Project Design
-An overview of how we are going to implement this project 
+## Architecture at a Glance
 
-<img src="https://github.com/htmw/2026S-Algo-Rhythms/blob/main/assets/images/branding/gemini-generated-logo.png" width="500"/>
+```
+                                         ┌───────────────────┐
+                                         │   React Dashboard │
+                                         │  (Vite + Tailwind)│
+                                         └────────┬──────────┘
+                                                  │ HTTP + WebSocket
+                                                  ▼
+┌──────────┐    POST     notifications   ┌──────────────────┐     ┌──────────────┐
+│ Developer│ ──────────────────────────► │  API Server      │────►│ PostgreSQL   │
+│  Client  │ ◄── 202 Accepted.           │  Express + TS    │     │ (Multi-tenant│
+└──────────┘                             └────────┬─────────┘     │  + RLS)      │
+                                                  │ Enqueue       └──────────────┘
+                                                  ▼                      ▲
+                                         ┌─────────────────┐             │
+                                         │  Redis + BullMQ │             │
+                                         │  (Job Queue)    │             │
+                                         └────────┬────────┘             │
+                                                  │ Dequeue              │
+                                                  ▼                      │
+                                         ┌────────────────┐              │
+                                         │   Worker       │──────────────┘
+                                         │  (Delivery +   │
+                                         │ Feature Ext.)  │
+                                         └───┬────────┬───┘
+                                             │        │
+                              ┌──────────────┘        └──────────────────┐
+                              ▼                                          ▼
+                     ┌───────────────────┐                    ┌─────────────────────┐
+                     │  ML Service       │                    │  Delivery Channels  │
+                     │  FastAPI + XGBoost│                    │  Email              │
+                     │  Epsilon-Greedy   │                    │  Push               │
+                     └───────────────────┘                    │  SMS                │
+                                                              │  In-App             │
+                                                              └─────────────────────┘
+```
 
+| Component | Technology | Purpose |
+|---|---|---|
+| **API Server** | Node.js, Express, TypeScript | Request handling, auth, validation, enqueuing |
+| **Worker** | Node.js, BullMQ, TypeScript | Feature extraction, ML routing, delivery execution |
+| **ML Service** | Python, FastAPI, XGBoost | Engagement prediction, epsilon-greedy exploration |
+| **Database** | PostgreSQL 16 | Multi-tenant storage with row-level security |
+| **Cache/Queue** | Redis + BullMQ | Async job processing, rate limiting, caching |
+| **Dashboard** | React, Vite, Tailwind, shadcn/ui | Real-time analytics, routing intelligence, notification explorer |
+| **Real-time** | Socket.IO | In-app delivery channel + live dashboard updates |
+| **Observability** | Prometheus, Grafana, Pino | Metrics, dashboards, structured JSON logging |
+| **CI/CD** | Docker, GitHub Actions | Containerized deployment, automated testing, secret scanning |
+
+***
+
+## Core Algorithms
+
+| Algorithm | Role | How It Works |
+|---|---|---|
+| **XGBoost** | Channel Prediction | Decision trees trained on delivery outcomes. Each tree corrects the previous tree's errors. Outputs per-channel engagement probability-highest wins. |
+| **Epsilon-Greedy** | Exploration Strategy | 90% exploit (use model's best prediction), 10% explore (try alternative channels). Prevents the model from getting stuck on old data. |
+| **Circuit Breaker** | Reliability | Monitors provider failure rates in real-time. Opens on threshold -> reroutes to next-best channel -> auto-recovers utilizing a half-open test after cooldown. |
+
+***
+
+## Diagrams
+
+### Architecture Diagram
+_See Architecture at a Glance above. Detailed component diagram coming Sprint 1._
+
+### ER Diagram
+_Coming Sprint 1_
+
+### Context Diagram
+_Coming Sprint 1_
+
+### Sequence Diagram
+_Coming Sprint 1_
 
 ***
 
@@ -99,30 +173,146 @@ An overview of how we are going to implement this project
 
 ***
 
+## NotifyEngine Final Application Artifacts
+
+### Final MVP Demo
+_Coming Sprint 3_
+
+### Application Manuals
+
+**User Manual**-_Coming Sprint 3_
+
+**Deployment Manual**-_Coming Sprint 3_
+
+**API Documentation**-_Coming Sprint 3_
+
+### Technical Paper
+_Draft coming Sprint 2 · Final coming Sprint 3_
+
+***
 
 ## CS691 - Spring 2026 Deliverables
 
+### Product User Stories and Acceptance Criteria
 
-### Presentations (Sprint Reviews)
+_View User Stories and Acceptance Criteria Spreadsheet as PDF | Download Product Backlog as Excel Workbook-Coming Sprint 1_
+
+***
+
+### Sprint 0
+
+#### Presentations
+
 0. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
 <br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf)
 <br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
+#### Completed Tasks
+_0. [Sprint 0 Completed Tasks]()-Coming Soon_
 
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
-
-### Team Working Agreement
-
-[Team Working Agreement as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Team-Working-Agreement/Team_Working_Agreement.pdf) | 
-[Download Team Working Agreement as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Team-Working-Agreement/Team_Working_Agreement.docx)
-
-### Retrospective
+#### Retrospective
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
 
 ***
 
+### Sprint 1
+
+#### Planning
+_1. Watch Sprint 1 Sprint Planning Video | Click here to download mp4 file-Coming Mar 26_
+
+#### Presentations (Sprint Reviews)
+_1. Watch Sprint 1 Presentation Video | Click here to download mp4 File-Coming Mar 26_
+<br />_1a. View Sprint 1 Presentation Slides as PDF_
+<br />_1b. Download Sprint 1 Presentation Slides as PowerPoint_
+
+#### User Stories and Acceptance Criteria Sprintwise
+_1a. View Sprint 1 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming Mar 26_
+<br />_1b. Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook_
+
+#### Application Test Cases
+_1a. View Sprint 1 Test Cases as PDF-Coming Mar 26_
+<br />_1b. Download Sprint 1 Test Cases as Excel Workbook_
+
+#### Prototype and Source Code
+_1a. Link to Prototype-Coming Mar 26_
+<br />_1b. Sprint 1 Source Code_
+
+#### Sprint Burndown Chart and Completed Tasks
+_1a. Sprint 1 Burndown Chart-Coming Mar 26_
+<br />_1b. Completed Tasks_
+
+#### Retrospective
+_1. Watch Sprint 1 Retrospective Video | Click here to download mp4 File-Coming Mar 26_
+
+***
+
+### Sprint 2
+
+#### Planning
+_2. Watch Sprint 2 Sprint Planning Video | Click here to download mp4 file-Coming Apr 16_
+
+#### Presentations (Sprint Reviews)
+_2. Watch Sprint 2 Presentation Video | Click here to download mp4 File-Coming Apr 16_
+<br />_2a. View Sprint 2 Presentation Slides as PDF_
+<br />_2b. Download Sprint 2 Presentation Slides as PowerPoint_
+
+#### User Stories and Acceptance Criteria Sprintwise
+_2a. View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming Apr 16_
+<br />_2b. Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook_
+
+#### Application Test Cases
+_2a. View Sprint 2 Test Cases as PDF-Coming Apr 16_
+<br />_2b. Download Sprint 2 Test Cases as Excel Workbook_
+
+#### Prototype and Source Code
+_2a. Link to Prototype-Coming Apr 16_
+<br />_2b. Sprint 2 Source Code_
+
+#### Sprint Burndown Chart and Completed Tasks
+_2a. Sprint 2 Burndown Chart-Coming Apr 16_
+<br />_2b. Completed Tasks_
+
+#### Retrospective
+_2. Watch Sprint 2 Retrospective Video | Click here to download mp4 File-Coming Apr 16_
+
+***
+
+### Sprint 3
+
+#### Planning
+_3. Watch Sprint 3 Sprint Planning Video | Click here to download mp4 file-Coming May 14_
+
+#### Presentations (Sprint Reviews)
+_3. Watch Sprint 3 Presentation Video | Click here to download mp4 File-Coming May 14_
+<br />_3a. View Sprint 3 Presentation Slides as PDF_
+<br />_3b. Download Sprint 3 Presentation Slides as PowerPoint_
+
+#### User Stories and Acceptance Criteria Sprintwise
+_3a. View Sprint 3 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming May 14_
+<br />_3b. Download Sprint 3 User Stories and Acceptance Criteria as Excel Workbook_
+
+#### Application Test Cases
+_3a. View Sprint 3 Test Cases as PDF-Coming May 14_
+<br />_3b. Download Sprint 3 Test Cases as Excel Workbook_
+
+#### Prototype and Source Code
+_3a. Link to Prototype-Coming May 14_
+<br />_3b. Sprint 3 Source Code_
+
+#### Sprint Burndown Chart and Completed Tasks
+_3a. Sprint 3 Burndown Chart-Coming May 14_
+<br />_3b. Completed Tasks_
+
+#### Retrospective
+_3. Watch Sprint 3 Retrospective Video | Click here to download mp4 File-Coming May 14_
+
+***
+
+## Team Working Agreement
+
+[Team Working Agreement as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Team-Working-Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Team-Working-Agreement/Team_Working_Agreement.docx)
+
+***
 
 ## Additional Project Artifacts
 
@@ -133,3 +323,28 @@ An overview of how we are going to implement this project
 | <img src="https://github.com/htmw/2026S-Algo-Rhythms/raw/main/assets/images/personas/sarah-kim.jpeg" width="250" height="300"> | <img src="https://github.com/htmw/2026S-Algo-Rhythms/raw/main/assets/images/personas/daniel-ross.jpeg" width="250" height="300"> | <img src="https://github.com/htmw/2026S-Algo-Rhythms/raw/main/assets/images/personas/amanda-lopez.jpeg" width="250" height="300"> |
 | **Sarah Kim** | **Daniel Ross** | **Amanda Lopez** |
 | [Backend Developer Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Backend_Developer.pdf) | [Product Manager Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Product_Manager.pdf) | [Growth Lead Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Growth_Lead.pdf) |
+
+***
+
+### Monorepo Structure
+
+```
+notifyengine/
+├── apps/
+│   ├── api/              # Node.js Express API server (TypeScript)
+│   ├── worker/           # BullMQ queue workers (TypeScript)
+│   ├── ml-service/       # Python FastAPI ML prediction + training
+│   └── dashboard/        # React admin dashboard (Vite + Tailwind)
+├── packages/
+│   └── shared/           # Shared TypeScript types + constants
+├── infra/
+│   ├── docker-compose.yml
+│   ├── prometheus.yml
+│   ├── grafana/dashboards/
+│   └── migrations/       # PostgreSQL migrations
+├── models/               # XGBoost model artifacts
+├── .github/workflows/    # CI/CD + TruffleHog secret scanning
+├── turbo.json
+├── package.json
+└── CLAUDE.md             # Project config with coding standards + security rules
+```
