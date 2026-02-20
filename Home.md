@@ -115,6 +115,7 @@ An overview of how we are going to implement this project
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Team-Working-Agreement/Team_Working_Agreement.pdf)
+[Team Working Agreement as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Team-Working-Agreement/Team_Working_Agreement.docx)
 
 ### Retrospective
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/assets/Sprint%200%20Retrospective.mp4)
