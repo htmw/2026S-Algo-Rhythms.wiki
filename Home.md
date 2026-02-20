@@ -125,8 +125,8 @@ An overview of how we are going to implement this project
 ## Additional Project Artifacts
 
 ### Product Personas
-[Sarah Kim - Backend Developer](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Sarah_Kim_Backend_Developer.pdf)
+[Sarah Kim - Backend Developer](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Backend_Developer.pdf)
 <br/>
-[Daniel Ross - Product Manager](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Daniel_Ross_Product_Manager.pdf)
+[Daniel Ross - Product Manager](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Product_Manager.pdf)
 <br/>
-[Amanda Lopez - Growth Lead](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Amanda_Lopez_Growth_Lead.pdf)
+[Amanda Lopez - Growth Lead](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Growth_Lead.pdf)
