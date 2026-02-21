@@ -31,7 +31,7 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 <table>
   <tr>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Zeeya.png" width="250"><br /><strong>Zeeya Ramani</strong><br />Data Analyst / Developer</td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250"><br /><strong>Salvatore Ardisi</strong><br />Technical Lead & Architect / Scrum Master</td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250"><br /><strong>Salvatore Ardisi</strong><br />Developer / Scrum Master</td>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpeg" width="250"><br /><strong>Rhythm Patel</strong><br />AI Engineer / Developer</td>
   </tr>
   <tr>
