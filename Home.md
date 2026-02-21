@@ -7,8 +7,7 @@
   <h1>NotifyEngine</h1>
   <p><strong>ML-Powered Notification Delivery Service with Adaptive Channel Routing</strong></p>
   <p>
-    <a href="https://notifyengine.io">Website</a> · 
-    <a href="https://github.com/htmw/2026S-Algo-Rhythms">Repository</a>
+    <a href="https://notifyengine.io">Website</a>
   </p>
 </div>
 
