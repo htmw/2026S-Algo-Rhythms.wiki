@@ -21,7 +21,7 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 
 **Key outcomes:** Higher engagement rates, lower SMS spending, circuit breaker during provider outages, and no manual routing logic to maintain.
 
-[Project Description as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project%20Description.pdf) | [Download Project Description as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Project%20Description.docx)
+[Project Description as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project_Description.pdf) | [Download Project Description as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Project_Description.docx)
 
 ***
 
