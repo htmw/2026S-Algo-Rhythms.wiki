@@ -1,4 +1,4 @@
-# NotifyEngine - Pace University Capstone Project
+# NotifyEngine
 
 ***
 
