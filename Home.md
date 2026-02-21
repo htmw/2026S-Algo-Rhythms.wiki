@@ -22,6 +22,8 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 
 **Key outcomes:** Higher engagement rates, lower SMS spending, circuit breaker during provider outages, and no manual routing logic to maintain.
 
+[Project Description as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project-Description) | [Download Project Description as DOCX(https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project-Description)
+
 ***
 
 ## Team Members
@@ -108,16 +110,16 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 ## Diagrams
 
 ### Architecture Diagram
-_See Architecture at a Glance above. Detailed component diagram coming Sprint 1._
+_See Architecture at a Glance above._
 
 ### ER Diagram
-_Coming Sprint 1_
+
 
 ### Context Diagram
-_Coming Sprint 1_
+
 
 ### Sequence Diagram
-_Coming Sprint 1_
+
 
 ***
 
@@ -174,29 +176,8 @@ _Coming Sprint 1_
 
 ***
 
-## NotifyEngine Final Application Artifacts
-
-### Final MVP Demo
-_Coming Sprint 3_
-
-### Application Manuals
-
-**User Manual**-_Coming Sprint 3_
-
-**Deployment Manual**-_Coming Sprint 3_
-
-**API Documentation**-_Coming Sprint 3_
-
-### Technical Paper
-_Draft coming Sprint 2 · Final coming Sprint 3_
-
-***
-
 ## CS691 - Spring 2026 Deliverables
 
-### Product User Stories and Acceptance Criteria
-
-_View User Stories and Acceptance Criteria Spreadsheet as PDF | Download Product Backlog as Excel Workbook-Coming Sprint 1_
 
 ***
 
@@ -209,103 +190,10 @@ _View User Stories and Acceptance Criteria Spreadsheet as PDF | Download Product
 <br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
 #### Completed Tasks
-_0. [Sprint 0 Completed Tasks]()-Coming Soon_
+0. [Sprint 0 Completed Tasks]()
 
 #### Retrospective
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
-
-***
-
-### Sprint 1
-
-#### Planning
-_1. Watch Sprint 1 Sprint Planning Video | Click here to download mp4 file-Coming Mar 26_
-
-#### Presentations (Sprint Reviews)
-_1. Watch Sprint 1 Presentation Video | Click here to download mp4 File-Coming Mar 26_
-<br />_1a. View Sprint 1 Presentation Slides as PDF_
-<br />_1b. Download Sprint 1 Presentation Slides as PowerPoint_
-
-#### User Stories and Acceptance Criteria Sprintwise
-_1a. View Sprint 1 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming Mar 26_
-<br />_1b. Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook_
-
-#### Application Test Cases
-_1a. View Sprint 1 Test Cases as PDF-Coming Mar 26_
-<br />_1b. Download Sprint 1 Test Cases as Excel Workbook_
-
-#### Prototype and Source Code
-_1a. Link to Prototype-Coming Mar 26_
-<br />_1b. Sprint 1 Source Code_
-
-#### Sprint Burndown Chart and Completed Tasks
-_1a. Sprint 1 Burndown Chart-Coming Mar 26_
-<br />_1b. Completed Tasks_
-
-#### Retrospective
-_1. Watch Sprint 1 Retrospective Video | Click here to download mp4 File-Coming Mar 26_
-
-***
-
-### Sprint 2
-
-#### Planning
-_2. Watch Sprint 2 Sprint Planning Video | Click here to download mp4 file-Coming Apr 16_
-
-#### Presentations (Sprint Reviews)
-_2. Watch Sprint 2 Presentation Video | Click here to download mp4 File-Coming Apr 16_
-<br />_2a. View Sprint 2 Presentation Slides as PDF_
-<br />_2b. Download Sprint 2 Presentation Slides as PowerPoint_
-
-#### User Stories and Acceptance Criteria Sprintwise
-_2a. View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming Apr 16_
-<br />_2b. Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook_
-
-#### Application Test Cases
-_2a. View Sprint 2 Test Cases as PDF-Coming Apr 16_
-<br />_2b. Download Sprint 2 Test Cases as Excel Workbook_
-
-#### Prototype and Source Code
-_2a. Link to Prototype-Coming Apr 16_
-<br />_2b. Sprint 2 Source Code_
-
-#### Sprint Burndown Chart and Completed Tasks
-_2a. Sprint 2 Burndown Chart-Coming Apr 16_
-<br />_2b. Completed Tasks_
-
-#### Retrospective
-_2. Watch Sprint 2 Retrospective Video | Click here to download mp4 File-Coming Apr 16_
-
-***
-
-### Sprint 3
-
-#### Planning
-_3. Watch Sprint 3 Sprint Planning Video | Click here to download mp4 file-Coming May 14_
-
-#### Presentations (Sprint Reviews)
-_3. Watch Sprint 3 Presentation Video | Click here to download mp4 File-Coming May 14_
-<br />_3a. View Sprint 3 Presentation Slides as PDF_
-<br />_3b. Download Sprint 3 Presentation Slides as PowerPoint_
-
-#### User Stories and Acceptance Criteria Sprintwise
-_3a. View Sprint 3 User Stories and Acceptance Criteria Spreadsheet as PDF-Coming May 14_
-<br />_3b. Download Sprint 3 User Stories and Acceptance Criteria as Excel Workbook_
-
-#### Application Test Cases
-_3a. View Sprint 3 Test Cases as PDF-Coming May 14_
-<br />_3b. Download Sprint 3 Test Cases as Excel Workbook_
-
-#### Prototype and Source Code
-_3a. Link to Prototype-Coming May 14_
-<br />_3b. Sprint 3 Source Code_
-
-#### Sprint Burndown Chart and Completed Tasks
-_3a. Sprint 3 Burndown Chart-Coming May 14_
-<br />_3b. Completed Tasks_
-
-#### Retrospective
-_3. Watch Sprint 3 Retrospective Video | Click here to download mp4 File-Coming May 14_
 
 ***
 
