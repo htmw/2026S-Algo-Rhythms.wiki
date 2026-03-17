@@ -195,8 +195,8 @@ _See Architecture at a Glance above._
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint1_Burndown_Chart.pdf)
 ***
 ## Sprint Planning
-0. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Planning.mp4)
-1. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=PLACEHOLDER) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint2_Planning.mp4)
+0. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
+1. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=PLACEHOLDER)
 ***
 ## Retrospectives
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
