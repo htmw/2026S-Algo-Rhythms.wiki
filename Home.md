@@ -109,7 +109,156 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 ## Diagrams
 
 ### Architecture Diagram
-_See Architecture at a Glance above._
+```mermaid
+graph TB
+    subgraph Clients["CLIENTS / TENANTS"]
+        APP1["App 1<br/>REST API Client"]
+        APP2["App 2<br/>REST API Client"]
+        APP3["App N<br/>REST API Client"]
+    end
+
+    subgraph API["API SERVER (Express + TypeScript)"]
+        AUTH["API Key Auth<br/>SHA-256 Lookup"]
+        VALID["Zod Validation<br/>Middleware"]
+        RATE["Rate Limiter<br/>Token Bucket"]
+        ROUTES["REST Endpoints<br/>/v1/notifications<br/>/v1/tenants<br/>/v1/channels"]
+        SOCKETIO["Socket.IO Server<br/>Dashboard Events"]
+    end
+
+    subgraph Queue["MESSAGE QUEUE (Redis + BullMQ)"]
+        CRIT["notifications:critical<br/>concurrency: 20"]
+        HIGH["notifications:high<br/>concurrency: 10"]
+        STD["notifications:standard<br/>concurrency: 5"]
+        BULK["notifications:bulk<br/>concurrency: 2"]
+        DLQ["notifications:dlq<br/>manual review"]
+        RETRAIN["ml:retrain<br/>periodic"]
+        ROLLUP["stats:rollup<br/>periodic"]
+    end
+
+    subgraph Worker["DELIVERY WORKER (Node.js + TypeScript)"]
+        JOBPICK["Job Processor<br/>BullMQ Worker"]
+        FEAT["Feature Extractor<br/>15-Feature Vector"]
+        ROUTER["Channel Router<br/>Static / Adaptive / Forced"]
+        CB["Circuit Breaker<br/>Per-Channel State"]
+        EMAIL["Email Delivery<br/>Nodemailer / Mailtrap"]
+        SMS["SMS Webhook<br/>Mock Provider"]
+        WS["WebSocket Delivery<br/>Socket.IO"]
+        WEBHOOK["Generic Webhook<br/>HMAC Signed"]
+    end
+
+    subgraph ML["ML SERVICE (Python + FastAPI)"]
+        PREDICT["POST /predict<br/>XGBoost Inference"]
+        TRAIN["POST /train<br/>Model Retraining"]
+        SYNTH["Synthetic Data<br/>Generator"]
+        MODEL["XGBoost Model<br/>.joblib Artifact"]
+    end
+
+    subgraph DB["POSTGRESQL 16"]
+        TENANTS["tenants"]
+        APIKEYS["api_keys<br/>SHA-256 Hashed"]
+        CHANNELS["channels<br/>Circuit Breaker State"]
+        NOTIF["notifications<br/>routing_decision JSONB"]
+        DELIVERY["delivery_attempts<br/>feature_vector JSONB"]
+        STATS["recipient_channel_stats<br/>Aggregated Metrics"]
+        MODELMETA["model_metadata<br/>Accuracy + Importance"]
+        USAGE["usage_records<br/>Per-Tenant Metering"]
+        RLS["Row-Level Security<br/>app.current_tenant_id"]
+    end
+
+    subgraph Dashboard["DASHBOARD (React + Vite + TypeScript)"]
+        DASH_UI["Admin Dashboard<br/>TanStack Query"]
+        REALTIME["Real-Time Feed<br/>Socket.IO Client"]
+        ROUTING_INT["Routing Intelligence<br/>Feature Importance"]
+    end
+
+    subgraph Observability["OBSERVABILITY"]
+        PROM["Prometheus<br/>Metrics Collection"]
+        GRAF["Grafana<br/>Dashboards"]
+        PINO["Pino<br/>Structured JSON Logs"]
+    end
+
+    APP1 -->|"HTTPS + API Key"| AUTH
+    APP2 -->|"HTTPS + API Key"| AUTH
+    APP3 -->|"HTTPS + API Key"| AUTH
+
+    AUTH --> VALID
+    VALID --> RATE
+    RATE --> ROUTES
+    ROUTES -->|"Enqueue Job<br/>Return 202"| Queue
+    ROUTES -->|"Read/Write"| DB
+
+    API -->|"Pub/Sub Subscribe<br/>dashboard:events"| Queue
+    SOCKETIO -->|"Broadcast Events"| Dashboard
+
+    CRIT --> JOBPICK
+    HIGH --> JOBPICK
+    STD --> JOBPICK
+    BULK --> JOBPICK
+
+    JOBPICK --> FEAT
+    FEAT -->|"Query Stats"| DB
+    FEAT --> ROUTER
+    ROUTER -->|"POST /predict"| PREDICT
+    PREDICT --> MODEL
+    ROUTER --> CB
+
+    CB --> EMAIL
+    CB --> SMS
+    CB --> WS
+    CB --> WEBHOOK
+
+    EMAIL -->|"Record Attempt"| DB
+    SMS -->|"Record Attempt"| DB
+    WS -->|"Record Attempt"| DB
+    WEBHOOK -->|"Record Attempt"| DB
+
+    Worker -->|"Publish Events"| Queue
+
+    TRAIN -->|"Read Training Data"| DB
+    TRAIN --> MODEL
+    TRAIN -->|"Store Metadata"| DB
+    RETRAIN -->|"Trigger"| TRAIN
+    ROLLUP -->|"Aggregate Stats"| DB
+
+    DASH_UI -->|"REST API Only"| ROUTES
+    REALTIME -->|"Socket.IO"| SOCKETIO
+
+    Worker --> PINO
+    API --> PINO
+    ML --> PINO
+    PROM -->|"Scrape Metrics"| API
+    PROM -->|"Scrape Metrics"| Worker
+    PROM -->|"Scrape Metrics"| ML
+    PROM --> GRAF
+
+    classDef apiStyle fill:#2563eb,stroke:#1d4ed8,color:#fff
+    classDef workerStyle fill:#7c3aed,stroke:#6d28d9,color:#fff
+    classDef mlStyle fill:#059669,stroke:#047857,color:#fff
+    classDef dbStyle fill:#dc2626,stroke:#b91c1c,color:#fff
+    classDef queueStyle fill:#d97706,stroke:#b45309,color:#fff
+    classDef dashStyle fill:#0891b2,stroke:#0e7490,color:#fff
+    classDef obsStyle fill:#4b5563,stroke:#374151,color:#fff
+
+    class AUTH,VALID,RATE,ROUTES,SOCKETIO apiStyle
+    class JOBPICK,FEAT,ROUTER,CB,EMAIL,SMS,WS,WEBHOOK workerStyle
+    class PREDICT,TRAIN,SYNTH,MODEL mlStyle
+    class TENANTS,APIKEYS,CHANNELS,NOTIF,DELIVERY,STATS,MODELMETA,USAGE,RLS dbStyle
+    class CRIT,HIGH,STD,BULK,DLQ,RETRAIN,ROLLUP queueStyle
+    class DASH_UI,REALTIME,ROUTING_INT dashStyle
+    class PROM,GRAF,PINO obsStyle
+```
+
+## Service Boundaries
+
+| Service | Technology | Responsibility | Does NOT |
+|---------|-----------|----------------|----------|
+| **API Server** | Express + TypeScript | Auth, validation, rate limiting, enqueue, REST endpoints, Socket.IO dashboard events | Deliver notifications, call ML service, process BullMQ jobs |
+| **Worker** | Node.js + BullMQ | Job processing, feature extraction, ML routing calls, delivery execution, outcome recording | Serve HTTP endpoints, train ML models |
+| **ML Service** | Python + FastAPI | XGBoost prediction, model training, synthetic data generation | Serve notifications, connect to queue |
+| **Dashboard** | React + Vite | Admin UI, real-time feed, routing intelligence visualization | Connect to DB directly, call ML service |
+| **PostgreSQL** | PostgreSQL 16 | All persistent data with Row-Level Security per tenant | - |
+| **Redis** | Redis 7 + BullMQ | Job queuing, rate limiting, usage counters, pub/sub events | - |
+
 
 ### ER Diagram
 
