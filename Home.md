@@ -392,13 +392,15 @@ notifyengine/
 ├── packages/
 │   └── shared/           # Shared TypeScript types + constants
 ├── infra/
-│   ├── docker-compose.yml
-│   ├── prometheus.yml
-│   ├── grafana/dashboards/
-│   └── migrations/       # PostgreSQL migrations
-├── models/               # XGBoost model artifacts
+│   ├── migrations/       # PostgreSQL migrations (numbered, sequential)
+│   ├── seed/             # Database seed scripts
+│   └── migrate.ts        # Migration runner
+├── scripts/              # Dev setup and utility scripts
 ├── .github/workflows/    # CI/CD + TruffleHog secret scanning
-├── turbo.json
-├── package.json
+├── docker-compose.yml    # Dev infrastructure (Postgres, Redis, Mailpit, ML)
+├── turbo.json            # Turborepo pipeline config
+├── .env.example          # Environment variable template
+├── package.json          # Root workspace config
+├── README.md
 └── CLAUDE.md             # Project config with coding standards + security rules
 ```
