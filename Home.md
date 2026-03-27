@@ -17,10 +17,6 @@
 
 NotifyEngine is an intelligent notification routing service that learns from user behavior to automatically choose the best delivery channel (email, SMS, push, or in‑app) for every message. Designed for developers and product teams sending high‑volume notifications, it replaces static routing rules with an XGBoost ML model that adapts per‑user in real time.
 
-Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority rules, and enterprise platforms like Braze or MoEngage that cost $50K+/year and aren't developer-first, NotifyEngine offers a simple API with per‑user ML routing that continuously improves with every notification sent.
-
-**Key outcomes:** Higher engagement rates, lower SMS spending, circuit breaker during provider outages, and no manual routing logic to maintain.
-
 [Project Description as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project_Description.pdf) | [Download Project Description as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Project_Description.docx)
 
 ***
