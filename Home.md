@@ -442,11 +442,11 @@ sequenceDiagram
 ***
 ## User Stories w/ Acceptance Criteria
 - [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/User%20Stories.pdf)
-- [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories/User%20Stories.xlsx)
+- [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories/User%20Stories.xlsx)
 ***
 ## Acceptance Criteria
 - [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.pdf)
-- [View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.xlsx)
+- [Download Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.xlsx)
 ***
 ## Application Test Cases
 - [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Test-Cases/Test_Cases.pdf)
