@@ -112,141 +112,39 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 ### Architecture Diagram
 ```mermaid
 graph TB
-    subgraph Clients["CLIENTS / TENANTS"]
-        APP1["App 1<br/>REST API Client"]
-        APP2["App 2<br/>REST API Client"]
-        APP3["App N<br/>REST API Client"]
+    CLIENT["Developer / Client App"]
+
+    subgraph DOCKER["Docker Compose - Infrastructure"]
+        PG["PostgreSQL 16<br/>Port 5432<br/>Multi-tenant RLS"]
+        REDIS["Redis 7<br/>Port 6379<br/>BullMQ Queues"]
+        MAILPIT["Mailpit<br/>SMTP 1025 / UI 8025<br/>Local Email Testing"]
+        ML["ML Service<br/>Python FastAPI<br/>Port 8000<br/>XGBoost Predictions"]
     end
 
-    subgraph API["API SERVER (Express + TypeScript)"]
-        AUTH["API Key Auth<br/>SHA-256 Lookup"]
-        VALID["Zod Validation<br/>Middleware"]
-        RATE["Rate Limiter<br/>Token Bucket"]
-        ROUTES["REST Endpoints<br/>/v1/notifications<br/>/v1/tenants<br/>/v1/channels"]
-        SOCKETIO["Socket.IO Server<br/>Dashboard Events"]
+    subgraph HOST["Host Machine - Node.js Services"]
+        API["API Server<br/>Express + TypeScript<br/>Port 3000"]
+        WORKER["Delivery Worker<br/>BullMQ + TypeScript<br/>4 Priority Queues"]
+        DASH["Dashboard<br/>React + Vite<br/>Port 5173"]
     end
 
-    subgraph Queue["MESSAGE QUEUE (Redis + BullMQ)"]
-        CRIT["notifications:critical<br/>concurrency: 20"]
-        HIGH["notifications:high<br/>concurrency: 10"]
-        STD["notifications:standard<br/>concurrency: 5"]
-        BULK["notifications:bulk<br/>concurrency: 2"]
-        DLQ["notifications:dlq<br/>manual review"]
-        RETRAIN["ml:retrain<br/>periodic"]
-        ROLLUP["stats:rollup<br/>periodic"]
-    end
+    CLIENT -->|"POST /v1/notifications<br/>Bearer API Key"| API
+    CLIENT -->|"GET /v1/notifications/:id"| API
+    DASH -->|"REST API calls"| API
 
-    subgraph Worker["DELIVERY WORKER (Node.js + TypeScript)"]
-        JOBPICK["Job Processor<br/>BullMQ Worker"]
-        FEAT["Feature Extractor<br/>15-Feature Vector"]
-        ROUTER["Channel Router<br/>Static / Adaptive / Forced"]
-        CB["Circuit Breaker<br/>Per-Channel State"]
-        EMAIL["Email Delivery<br/>Nodemailer / Mailtrap"]
-        SMS["SMS Webhook<br/>Mock Provider"]
-        WS["WebSocket Delivery<br/>Socket.IO"]
-        WEBHOOK["Generic Webhook<br/>HMAC Signed"]
-    end
+    API -->|"SHA-256 lookup<br/>parameterized SQL"| PG
+    API -->|"Enqueue jobs<br/>priority routing"| REDIS
+    API -->|"SET tenant context<br/>RLS enforcement"| PG
 
-    subgraph ML["ML SERVICE (Python + FastAPI)"]
-        PREDICT["POST /predict<br/>XGBoost Inference"]
-        TRAIN["POST /train<br/>Model Retraining"]
-        SYNTH["Synthetic Data<br/>Generator"]
-        MODEL["XGBoost Model<br/>.joblib Artifact"]
-    end
+    WORKER -->|"Pick up jobs"| REDIS
+    WORKER -->|"Record delivery attempts<br/>Update notification status"| PG
+    WORKER -->|"SMTP send"| MAILPIT
+    WORKER -.->|"POST /predict<br/>Sprint 2"| ML
 
-    subgraph DB["POSTGRESQL 16"]
-        TENANTS["tenants"]
-        APIKEYS["api_keys<br/>SHA-256 Hashed"]
-        CHANNELS["channels<br/>Circuit Breaker State"]
-        NOTIF["notifications<br/>routing_decision JSONB"]
-        DELIVERY["delivery_attempts<br/>feature_vector JSONB"]
-        STATS["recipient_channel_stats<br/>Aggregated Metrics"]
-        MODELMETA["model_metadata<br/>Accuracy + Importance"]
-        USAGE["usage_records<br/>Per-Tenant Metering"]
-        RLS["Row-Level Security<br/>app.current_tenant_id"]
-    end
+    ML -->|"Read training data<br/>Write model metadata"| PG
 
-    subgraph Dashboard["DASHBOARD (React + Vite + TypeScript)"]
-        DASH_UI["Admin Dashboard<br/>TanStack Query"]
-        REALTIME["Real-Time Feed<br/>Socket.IO Client"]
-        ROUTING_INT["Routing Intelligence<br/>Feature Importance"]
-    end
-
-    subgraph Observability["OBSERVABILITY"]
-        PROM["Prometheus<br/>Metrics Collection"]
-        GRAF["Grafana<br/>Dashboards"]
-        PINO["Pino<br/>Structured JSON Logs"]
-    end
-
-    APP1 -->|"HTTPS + API Key"| AUTH
-    APP2 -->|"HTTPS + API Key"| AUTH
-    APP3 -->|"HTTPS + API Key"| AUTH
-
-    AUTH --> VALID
-    VALID --> RATE
-    RATE --> ROUTES
-    ROUTES -->|"Enqueue Job<br/>Return 202"| Queue
-    ROUTES -->|"Read/Write"| DB
-
-    API -->|"Pub/Sub Subscribe<br/>dashboard:events"| Queue
-    SOCKETIO -->|"Broadcast Events"| Dashboard
-
-    CRIT --> JOBPICK
-    HIGH --> JOBPICK
-    STD --> JOBPICK
-    BULK --> JOBPICK
-
-    JOBPICK --> FEAT
-    FEAT -->|"Query Stats"| DB
-    FEAT --> ROUTER
-    ROUTER -->|"POST /predict"| PREDICT
-    PREDICT --> MODEL
-    ROUTER --> CB
-
-    CB --> EMAIL
-    CB --> SMS
-    CB --> WS
-    CB --> WEBHOOK
-
-    EMAIL -->|"Record Attempt"| DB
-    SMS -->|"Record Attempt"| DB
-    WS -->|"Record Attempt"| DB
-    WEBHOOK -->|"Record Attempt"| DB
-
-    Worker -->|"Publish Events"| Queue
-
-    TRAIN -->|"Read Training Data"| DB
-    TRAIN --> MODEL
-    TRAIN -->|"Store Metadata"| DB
-    RETRAIN -->|"Trigger"| TRAIN
-    ROLLUP -->|"Aggregate Stats"| DB
-
-    DASH_UI -->|"REST API Only"| ROUTES
-    REALTIME -->|"Socket.IO"| SOCKETIO
-
-    Worker --> PINO
-    API --> PINO
-    ML --> PINO
-    PROM -->|"Scrape Metrics"| API
-    PROM -->|"Scrape Metrics"| Worker
-    PROM -->|"Scrape Metrics"| ML
-    PROM --> GRAF
-
-    classDef apiStyle fill:#2563eb,stroke:#1d4ed8,color:#fff
-    classDef workerStyle fill:#7c3aed,stroke:#6d28d9,color:#fff
-    classDef mlStyle fill:#059669,stroke:#047857,color:#fff
-    classDef dbStyle fill:#dc2626,stroke:#b91c1c,color:#fff
-    classDef queueStyle fill:#d97706,stroke:#b45309,color:#fff
-    classDef dashStyle fill:#0891b2,stroke:#0e7490,color:#fff
-    classDef obsStyle fill:#4b5563,stroke:#374151,color:#fff
-
-    class AUTH,VALID,RATE,ROUTES,SOCKETIO apiStyle
-    class JOBPICK,FEAT,ROUTER,CB,EMAIL,SMS,WS,WEBHOOK workerStyle
-    class PREDICT,TRAIN,SYNTH,MODEL mlStyle
-    class TENANTS,APIKEYS,CHANNELS,NOTIF,DELIVERY,STATS,MODELMETA,USAGE,RLS dbStyle
-    class CRIT,HIGH,STD,BULK,DLQ,RETRAIN,ROLLUP queueStyle
-    class DASH_UI,REALTIME,ROUTING_INT dashStyle
-    class PROM,GRAF,PINO obsStyle
+    style DOCKER fill:#1a1a2e,color:#e0e0e0
+    style HOST fill:#16213e,color:#e0e0e0
+    style CLIENT fill:#0f3460,color:#e0e0e0
 ```
 
 ## Service Boundaries
@@ -265,10 +163,147 @@ graph TB
 
 
 ### Context Diagram
+```mermaid
+erDiagram
+    TENANTS ||--o{ API_KEYS : "authenticates via"
+    TENANTS ||--o{ CHANNELS : "delivers through"
+    TENANTS ||--o{ NOTIFICATIONS : "sends"
+    TENANTS ||--o{ RECIPIENT_CHANNEL_STATS : "tracks engagement for"
+    TENANTS ||--o{ MODEL_METADATA : "trains models for"
+    TENANTS ||--o{ USAGE_RECORDS : "meters usage for"
+    NOTIFICATIONS ||--o{ DELIVERY_ATTEMPTS : "attempted via"
+    CHANNELS ||--o{ DELIVERY_ATTEMPTS : "delivered through"
 
+    TENANTS {
+        uuid id PK
+        string name
+        string slug UK
+        string plan
+        boolean adaptive_routing_enabled
+        float exploration_rate
+    }
+
+    API_KEYS {
+        uuid id PK
+        uuid tenant_id FK
+        string key_hash UK
+        string key_prefix
+        string scopes
+    }
+
+    CHANNELS {
+        uuid id PK
+        uuid tenant_id FK
+        string type
+        string label
+        int priority
+        boolean is_enabled
+        string circuit_state
+    }
+
+    NOTIFICATIONS {
+        uuid id PK
+        uuid tenant_id FK
+        string recipient
+        string routing_mode
+        string priority
+        string status
+        jsonb routing_decision
+    }
+
+    DELIVERY_ATTEMPTS {
+        uuid id PK
+        uuid tenant_id FK
+        uuid notification_id FK
+        uuid channel_id FK
+        string status
+        boolean engaged
+        jsonb feature_vector
+    }
+
+    RECIPIENT_CHANNEL_STATS {
+        uuid id PK
+        uuid tenant_id FK
+        string recipient
+        string channel_type
+        int attempts_30d
+        int engagements_30d
+    }
+
+    MODEL_METADATA {
+        uuid id PK
+        uuid tenant_id FK
+        string version
+        float auc_roc
+        boolean is_active
+        jsonb feature_importance
+    }
+
+    USAGE_RECORDS {
+        uuid id PK
+        uuid tenant_id FK
+        date period_start
+        int notifications_sent
+    }
+```
 
 ### Sequence Diagram
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Client as Developer
+    participant API as API Server
+    participant PG as PostgreSQL
+    participant Redis as Redis / BullMQ
+    participant Worker as Delivery Worker
+    participant Email as Mailpit (SMTP)
 
+    Note over Client,Email: Phase 1 - Send Notification
+
+    Client->>API: POST /v1/notifications<br/>Authorization: Bearer ne_test_...
+    API->>PG: SELECT from api_keys<br/>WHERE key_hash = SHA-256(token)
+    PG-->>API: tenant_id, scopes
+    API->>PG: SET tenant context (set_config)
+    API->>PG: Validate with Zod, then<br/>INSERT notification (status: pending)
+    PG-->>API: notification id
+    API->>Redis: Enqueue to notifications-{priority}
+    API->>PG: UPDATE status = 'queued'
+    API-->>Client: 202 Accepted<br/>{ id, status: queued, status_url }
+
+    Note over Client,Email: Phase 2 - Delivery
+
+    Redis->>Worker: Job picked up
+    Worker->>PG: SET tenant context (set_config)
+    Worker->>PG: UPDATE status = 'processing'
+    Worker->>PG: SELECT channels<br/>WHERE is_enabled AND circuit_state = closed<br/>ORDER BY priority DESC
+
+    alt Sprint 1 - Static Routing
+        Note over Worker: Try channels in priority order
+    else Sprint 2 - Adaptive Routing
+        Worker->>Worker: Call ML Service /predict<br/>Epsilon-greedy channel selection
+    end
+
+    Worker->>Email: SMTP send to recipient
+    Email-->>Worker: 250 OK
+
+    Worker->>PG: INSERT delivery_attempt<br/>(status: success, duration_ms, tenant_id)
+    Worker->>PG: UPDATE notification<br/>status = delivered, delivered_via = email
+    Worker->>PG: RESET tenant context
+
+    Note over Client,Email: Phase 3 - Status Check
+
+    Client->>API: GET /v1/notifications/:id<br/>Authorization: Bearer ne_test_...
+    API->>PG: SELECT notification + delivery_attempts
+    PG-->>API: Full notification with attempts array
+    API-->>Client: 200 OK<br/>{ status: delivered, delivered_via: email,<br/>delivery_attempts: [...] }
+
+    Note over Client,Email: Phase 4 - Failure Path (if all channels fail)
+
+    Worker->>PG: UPDATE status = 'failed'
+    Note over Worker,Redis: BullMQ retries with exponential backoff
+    Worker->>Redis: After max retries: move to DLQ
+    Worker->>PG: UPDATE status = 'dlq'
+```
 
 ***
 
