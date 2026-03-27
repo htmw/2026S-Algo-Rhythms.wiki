@@ -13,7 +13,7 @@
 
 ---
 
-## Project Description
+# Project Description
 
 NotifyEngine is an intelligent notification routing service that learns from user behavior to automatically choose the best delivery channel (email, SMS, push, or in‑app) for every message. Designed for developers and product teams sending high‑volume notifications, it replaces static routing rules with an XGBoost ML model that adapts per‑user in real time.
 
@@ -25,7 +25,7 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 
 ***
 
-## Team Members
+# Team Members
 
 <div align="center">
 <table>
@@ -43,6 +43,7 @@ Unlike developer tools like Courier, Knock, or Novu that rely on fixed priority 
 </div>
 
 ***
+# Project Design
 
 ## Architecture at a Glance
 
@@ -271,7 +272,7 @@ graph TB
 
 ***
 
-## Languages and Tools
+# Languages and Tools
 
 ### Languages & Frameworks
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
