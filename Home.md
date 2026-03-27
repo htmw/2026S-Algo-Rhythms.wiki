@@ -400,8 +400,8 @@ sequenceDiagram
 
 ### Sprint 1
 1. [Watch Sprint 1 Presentation Video](https://youtu.be/v91gCXOvUg0) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.mp4)
-<br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.pdf)
-<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.pptx)
+<br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pdf)
+<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pptx)
 <br />1c. [Prototype](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
 <br />1d. [Watch Sprint 1 Demo Video](https://youtu.be/ch7gy-WcUP8) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Demo.mp4)
 <br />1e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
