@@ -158,11 +158,7 @@ graph TB
 | **PostgreSQL** | PostgreSQL 16 | All persistent data with Row-Level Security per tenant | - |
 | **Redis** | Redis 7 + BullMQ | Job queuing, rate limiting, usage counters, pub/sub events | - |
 
-
 ### ER Diagram
-
-
-### Context Diagram
 ```mermaid
 erDiagram
     TENANTS ||--o{ API_KEYS : "authenticates via"
@@ -245,6 +241,45 @@ erDiagram
         date period_start
         int notifications_sent
     }
+```
+
+### Context Diagram
+```mermaid
+graph TB
+    DEV["Developer / Client Application<br/>(Tenant)"]
+    ADMIN["Dashboard User<br/>(Tenant Admin)"]
+
+    subgraph SYSTEM["NotifyEngine"]
+        CORE["Notification Delivery Service<br/>with ML-Powered Adaptive Routing"]
+    end
+
+    EMAIL_PROV["Email Provider<br/>(Mailpit / SES)"]
+    SMS_PROV["SMS Provider<br/>(Webhook-based)"]
+    RECIPIENT["Notification Recipient<br/>(End User)"]
+
+    DEV -->|"POST /v1/notifications<br/>API Key Authentication<br/>JSON payload"| SYSTEM
+    DEV -->|"GET /v1/notifications/:id<br/>Check delivery status"| SYSTEM
+    DEV -->|"POST /v1/tenants/register<br/>Create account + API key"| SYSTEM
+
+    ADMIN -->|"View dashboard<br/>Monitor notifications<br/>Check delivery stats"| SYSTEM
+
+    SYSTEM -->|"SMTP email delivery<br/>HTML + plain text"| EMAIL_PROV
+    SYSTEM -->|"HTTP POST webhook<br/>HMAC-signed payload"| SMS_PROV
+    SYSTEM -.->|"WebSocket push<br/>Socket.IO real-time<br/>(Sprint 2)"| RECIPIENT
+
+    EMAIL_PROV -->|"Email arrives<br/>in inbox"| RECIPIENT
+    SMS_PROV -->|"SMS delivered<br/>to phone"| RECIPIENT
+
+    RECIPIENT -.->|"Opens email<br/>(tracking pixel)"| SYSTEM
+    RECIPIENT -.->|"Acknowledges WebSocket<br/>(ws_ack event)<br/>(Sprint 2)"| SYSTEM
+
+    style SYSTEM fill:#1a1a2e,stroke:#334155,color:#e0e0e0
+    style DEV fill:#0f3460,stroke:#1e3a5f,color:#e0e0e0
+    style ADMIN fill:#0f3460,stroke:#1e3a5f,color:#e0e0e0
+    style EMAIL_PROV fill:#4a1d6a,stroke:#5b2d7a,color:#e0e0e0
+    style SMS_PROV fill:#4a1d6a,stroke:#5b2d7a,color:#e0e0e0
+    style RECIPIENT fill:#1b4332,stroke:#2d6a4f,color:#e0e0e0
+    style CORE fill:#16213e,stroke:#1e3a5f,color:#e0e0e0
 ```
 
 ### Sequence Diagram
