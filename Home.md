@@ -445,8 +445,8 @@ sequenceDiagram
 - [Download Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.xlsx)
 ***
 ## Application Test Cases
-- [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Test-Cases/Test_Cases.pdf)
-- [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Test-Cases/Test_Cases.xlsx)
+- [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Test_Cases.pdf)
+- [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Test_Cases.xlsx)
 ***
 ## Monorepo Structure
 ```
