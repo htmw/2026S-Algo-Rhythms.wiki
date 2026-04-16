@@ -107,40 +107,47 @@ NotifyEngine is an intelligent notification routing service that learns from use
 
 ### Architecture Diagram
 ```mermaid
-graph TB
+graph LR
     CLIENT["Developer / Client App"]
-
-    subgraph DOCKER["Docker Compose - Infrastructure"]
-        PG["PostgreSQL 16<br/>Port 5432<br/>Multi-tenant RLS"]
-        REDIS["Redis 7<br/>Port 6379<br/>BullMQ Queues"]
-        MAILPIT["Mailpit<br/>SMTP 1025 / UI 8025<br/>Local Email Testing"]
-        ML["ML Service<br/>Python FastAPI<br/>Port 8000<br/>XGBoost Predictions"]
-    end
+    DASHUSER["Dashboard User<br/>(Tenant Admin)"]
 
     subgraph HOST["Host Machine - Node.js Services"]
-        API["API Server<br/>Express + TypeScript<br/>Port 3000"]
-        WORKER["Delivery Worker<br/>BullMQ + TypeScript<br/>4 Priority Queues"]
+        direction TB
         DASH["Dashboard<br/>React + Vite<br/>Port 5173"]
+        API["API Server<br/>Express + TypeScript<br/>Port 3000<br/>Socket.IO /dashboard"]
+        WORKER["Delivery Worker<br/>BullMQ + TypeScript<br/>4 Priority Queues<br/>Feature Extraction"]
     end
 
-    CLIENT -->|"POST /v1/notifications<br/>Bearer API Key"| API
-    CLIENT -->|"GET /v1/notifications/:id"| API
-    DASH -->|"REST API calls"| API
+    subgraph DOCKER["Docker Compose - Infrastructure"]
+        direction TB
+        REDIS["Redis 7<br/>Port 6379<br/>BullMQ + Pub/Sub"]
+        PG["PostgreSQL 16<br/>Port 5432<br/>Multi-tenant RLS"]
+        ML["ML Service<br/>Python FastAPI<br/>Port 8000<br/>XGBoost"]
+        MAILPIT["Mailpit<br/>SMTP 1025<br/>UI 8025"]
+    end
 
-    API -->|"SHA-256 lookup<br/>parameterized SQL"| PG
-    API -->|"Enqueue jobs<br/>priority routing"| REDIS
-    API -->|"SET tenant context<br/>RLS enforcement"| PG
+    CLIENT -->|"POST /v1/notifications"| API
+    CLIENT -->|"GET /v1/notifications/:id"| API
+    DASHUSER --> DASH
+    DASH -->|"REST API"| API
+    DASH -.->|"Socket.IO /dashboard"| API
+
+    API -->|"SHA-256 auth<br/>RLS context"| PG
+    API -->|"Enqueue jobs"| REDIS
+    API -.->|"SUBSCRIBE<br/>dashboard:events"| REDIS
 
     WORKER -->|"Pick up jobs"| REDIS
-    WORKER -->|"Record delivery attempts<br/>Update notification status"| PG
+    WORKER -->|"Record attempts<br/>Update status"| PG
+    WORKER -->|"POST /predict"| ML
     WORKER -->|"SMTP send"| MAILPIT
-    WORKER -.->|"POST /predict<br/>Sprint 2"| ML
+    WORKER -.->|"PUBLISH<br/>dashboard:events"| REDIS
 
-    ML -->|"Read training data<br/>Write model metadata"| PG
+    ML -->|"Training data<br/>Model metadata"| PG
 
     style DOCKER fill:#1a1a2e,color:#e0e0e0
     style HOST fill:#16213e,color:#e0e0e0
     style CLIENT fill:#0f3460,color:#e0e0e0
+    style DASHUSER fill:#0f3460,color:#e0e0e0
 ```
 
 ## Service Boundaries
