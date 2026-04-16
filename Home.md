@@ -342,6 +342,41 @@ sequenceDiagram
     Worker->>Redis: After max retries: move to DLQ
     Worker->>PG: UPDATE status = 'dlq'
 ```
+### Worker Lifecycle Diagram
+```mermaid
+flowchart LR
+    START(["Job arrives"]) --> STEP1
+
+    subgraph WORKER["Delivery Worker - per-job lifecycle"]
+        direction LR
+        STEP1["1 - Pick job<br/>from BullMQ"]
+        STEP2["2 - SET tenant context<br/>in Postgres"]
+        STEP3["3 - Query channels<br/>from Postgres"]
+        STEP4["4 - Extract features<br/>14 per channel"]
+        STEP5{"Routing mode?"}
+        STEP6A["6a - Static fallback<br/>priority order"]
+        STEP6B["6b - Call ML /predict<br/>epsilon-greedy"]
+        STEP7["7 - Deliver<br/>Email / WebSocket / Webhook"]
+        STEP8["8 - INSERT delivery_attempt<br/>with feature_vector"]
+        STEP9["9 - UPDATE notification status<br/>delivered / failed"]
+        STEP10["10 - PUBLISH dashboard:events<br/>to Redis"]
+        STEP11["11 - RESET tenant context<br/>release DB client"]
+
+        STEP1 --> STEP2 --> STEP3 --> STEP4 --> STEP5
+        STEP5 -->|Sprint 2 adaptive| STEP6B
+        STEP5 -->|Sprint 1 static| STEP6A
+        STEP6A --> STEP7
+        STEP6B --> STEP7
+        STEP7 --> STEP8 --> STEP9 --> STEP10 --> STEP11
+    end
+
+    STEP11 --> FINISH(["Job complete"])
+
+    style WORKER fill:#16213e,color:#e0e0e0
+    style START fill:#0f3460,color:#e0e0e0
+    style FINISH fill:#0f3460,color:#e0e0e0
+    style STEP5 fill:#4a3a1a,color:#e0e0e0
+```
 
 ***
 
