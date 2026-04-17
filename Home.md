@@ -436,7 +436,7 @@ flowchart LR
 ***
 ## Application Manuals
 ### NotifyEngine Technical Paper
-- [View Technical Paper as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/NotifyEngine-Technical-Paper.pdf) | [Download Technical Paper as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/NotifyEngine-Technical-Paper)
+- [View Technical Paper as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/NotifyEngine-Technical-Paper.pdf) | [Download Technical Paper as docx](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/NotifyEngine-Technical-Paper.docx)
 
 ***
 # CS691 - Spring 2026 Deliverables
