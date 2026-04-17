@@ -454,11 +454,12 @@ flowchart LR
 ***
 ## Sprint Planning
 0. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
-1. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=drfcmuYVQUI)
+1. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=JyItHEFeAZY)
 ***
 ## Retrospectives
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
 1. [Watch Sprint 1 Retrospective Video](https://youtu.be/KVFJlrGfPdA) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Retrospective.mp4)
+2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=drfcmuYVQUI) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Retrospective.mp4)
 ***
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Team-Working-Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Team-Working-Agreement/Team_Working_Agreement.docx)
