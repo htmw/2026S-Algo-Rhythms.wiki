@@ -454,7 +454,7 @@ flowchart LR
 ***
 ## Sprint Planning
 0. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
-1. [Watch Sprint 2 Planning Recording](https://www.youtu.be/drfcmuYVQUI)
+1. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=drfcmuYVQUI)
 ***
 ## Retrospectives
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
