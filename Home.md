@@ -459,7 +459,7 @@ flowchart LR
  [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=V9Zw7Vz6aOE) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.mp4)
 <br />3a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Presentation.pdf)
 <br />3b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.pptx)
-<br /3c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=PA02l6Y6SrI) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Demo.mp4)
+<br />3c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=PA02l6Y6SrI) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Demo.mp4)
 <br />3d. [Sprint 2 Source Code]
 ***
 ## Sprint Burndown Charts and Completed Tasks
@@ -496,10 +496,10 @@ flowchart LR
 | [Backend Developer Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Backend_Developer.pdf) | [Product Manager Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Product_Manager.pdf) | [Growth Lead Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Growth_Lead.pdf) |
 ***
 ## User Stories w/ Acceptance Criteria
-- [View for Sprint 1 as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.pdf)
-- [Download for Sprint 1 as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.xlsx)
-- [View for Sprint 2 as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.pdf)
-- [Download for Sprint 2 as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.xlsx)
+- [View Sprint 1 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.pdf)
+- [Download Sprint 1 User Stories w/ Acceptance Criteria as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.xlsx)
+- [View Sprint 2 User Stories w/ Acceptance Criteria as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.pdf)
+- [Download Sprint 2 User Stories w/ Acceptance Criteria as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.xlsx)
 ***
 ## Application Test Cases
 - [View Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Test_Cases.pdf)
