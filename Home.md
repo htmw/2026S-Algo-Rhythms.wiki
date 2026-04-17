@@ -432,25 +432,40 @@ flowchart LR
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 
 ***
+# NotifyEngine Final Artifacts
+***
+## Application Manuals
+### NotifyEngine Technical Paper
+- [View Technical Paper as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/NotifyEngine-Technical-Paper) | [Download Team Working Agreement as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Team-Working-Agreement/NotifyEngine-Technical-Paper)
+
+***
 # CS691 - Spring 2026 Deliverables
 ***
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-0. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
-<br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf)
-<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
+ [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
+<br />1a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf)
+<br />1b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
 ### Sprint 1
-1. [Watch Sprint 1 Presentation Video](https://youtu.be/v91gCXOvUg0) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.mp4)
-<br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pdf)
-<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pptx)
-<br />1c. [Prototype](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
-<br />1d. [Watch Sprint 1 Demo Video](https://youtu.be/ch7gy-WcUP8) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Demo.mp4)
-<br />1e. [Sprint 1 Source Code](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
+ [Watch Sprint 1 Presentation Video](https://youtu.be/v91gCXOvUg0) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.mp4)
+<br />2a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pdf)
+<br />2b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pptx)
+<br />2c. [Prototype](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
+<br />2d. [Watch Sprint 1 Demo Video](https://youtu.be/ch7gy-WcUP8) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Demo.mp4)
+<br />2e. [Sprint 1 Source Code]
+
+### Sprint 2
+ [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=V9Zw7Vz6aOE) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.mp4)
+<br />3a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Presentation.pdf)
+<br />3b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.pptx)
+<br /3c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=PA02l6Y6SrI) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Demo.mp4)
+<br />3d. [Sprint 2 Source Code]
 ***
 ## Sprint Burndown Charts and Completed Tasks
 0. [Sprint 0 Completed Tasks](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Sprint0_Completed_Tasks.pdf)
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint1_Burndown_Chart.pdf)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Burndown-Chart.pdf) 
 ***
 ## Sprint Planning
 0. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
@@ -467,6 +482,7 @@ flowchart LR
 ## Architecture Diagrams
 - [Conceptual Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/Conceptual_Architecture_Diagram.pdf)
 - [Sequence Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/Sequence_Diagram.pdf)
+- [Class Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/UML-Diagram.png)
 ***
 
 # Additional Project Artifacts
@@ -480,18 +496,16 @@ flowchart LR
 | [Backend Developer Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Backend_Developer.pdf) | [Product Manager Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Product_Manager.pdf) | [Growth Lead Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Growth_Lead.pdf) |
 ***
 ## User Stories w/ Acceptance Criteria
-- [View Sprint 1 User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-1-User-Stories.pdf)
-- [Download Sprint 1 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories/Sprint-1-User-Stories.xlsx)
-- [View Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-2-User-Stories.pdf)
-- [View Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-2-User-Stories.xlsx)
-***
-## Acceptance Criteria
-- [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.pdf)
-- [Download Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.xlsx)
+- [View for Sprint 1 as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.pdf)
+- [Download for Sprint 1 as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-1-User-Stories.xlsx)
+- [View for Sprint 2 as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.pdf)
+- [Download for Sprint 2 as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories-and-Acceptance-Criteria/Sprint-2-User-Stories.xlsx)
 ***
 ## Application Test Cases
-- [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Test_Cases.pdf)
-- [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Test_Cases.xlsx)
+- [View Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Test_Cases.pdf)
+- [View Sprint 1 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Test_Cases.xlsx)
+- [View Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Test-Cases.pdf)
+- [View Sprint 2 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Test-Cases.xlsx)
 ***
 ## Monorepo Structure
 ```
