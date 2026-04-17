@@ -482,7 +482,7 @@ flowchart LR
 ## Architecture Diagrams
 - [Conceptual Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/Conceptual_Architecture_Diagram.pdf)
 - [Sequence Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/Sequence_Diagram.pdf)
-- [Class Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/master/Documents/Diagrams/UML-Diagram.png)
+- [Class Diagram](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Diagrams/UML-Diagram.png)
 ***
 
 # Additional Project Artifacts
