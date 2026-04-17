@@ -480,8 +480,10 @@ flowchart LR
 | [Backend Developer Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Backend_Developer.pdf) | [Product Manager Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Product_Manager.pdf) | [Growth Lead Persona PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Persona_Growth_Lead.pdf) |
 ***
 ## User Stories w/ Acceptance Criteria
-- [View User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/User%20Stories.pdf)
-- [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories/User%20Stories.xlsx)
+- [View Sprint 1 User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-1-User-Stories.pdf)
+- [Download Sprint 1 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Stories/Sprint-1-User-Stories.xlsx)
+- [View Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-2-User-Stories.pdf)
+- [View Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/User-Stories/Sprint-2-User-Stories.xlsx)
 ***
 ## Acceptance Criteria
 - [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Acceptance-Criteria/Acceptance%20Criteria.pdf)
