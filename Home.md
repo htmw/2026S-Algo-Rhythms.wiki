@@ -22,47 +22,51 @@ NotifyEngine is an intelligent notification routing service that learns from use
 ***
 
 # Team Members
-
 <div align="center">
-
 <table>
-
   <tr>
-
     <td align="center" colspan="3">
-
-  <img src="https://github.com/user-attachments/assets/57029626-49f5-4fa8-88ea-2a3534c949db" width="250">
-
-  <br /><strong>Henry Wang</strong>
-
-  <br />AI/ML Advisor
-
-</td>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Zeeya.png" width="250"><br /><strong>Zeeya Ramani</strong><br />Data Analyst / Developer</td>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250"><br /><strong>Salvatore Ardisi</strong><br />AI Engineer / Developer</td>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpeg" width="250"><br /><strong>Rhythm Patel</strong><br />AI Engineer / Developer</td>
-
+      <img src="https://github.com/user-attachments/assets/57029626-49f5-4fa8-88ea-2a3534c949db" width="250">
+      <br /><strong>Henry Wang</strong>
+      <br />AI/ML Advisor
+    </td>
   </tr>
-
   <tr>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Dhawal.jpg" width="250"><br /><strong>Dhawalshree Mengane</strong><br />Data Analyst / Developer</td>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Mohammed.jpg" width="250"><br /><strong>Mohammed Nazir Yusif</strong><br />Security Engineer / Project Manager</td>
-
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Krish.png" width="250"><br /><strong>Krish Dhorajiya</strong><br />AI Engineer / Tester
-
-      </td>
-
-    </tr>
-
-  </table>
-
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Zeeya.png" width="250">
+      <br /><strong>Zeeya Ramani</strong>
+      <br />Data Analyst / Developer
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Salvatore.png" width="250">
+      <br /><strong>Salvatore Ardisi</strong>
+      <br />AI Engineer / Developer
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpeg" width="250">
+      <br /><strong>Rhythm Patel</strong>
+      <br />AI Engineer / Developer
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Dhawal.jpg" width="250">
+      <br /><strong>Dhawalshree Mengane</strong>
+      <br />Data Analyst / Developer
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Mohammed.jpg" width="250">
+      <br /><strong>Mohammed Nazir Yusif</strong>
+      <br />Security Engineer / Project Manager
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Krish.png" width="250">
+      <br /><strong>Krish Dhorajiya</strong>
+      <br />AI Engineer / Tester
+    </td>
+  </tr>
+</table>
 </div>
-
 
 ***
 # Project Design
