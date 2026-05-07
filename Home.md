@@ -27,7 +27,7 @@ NotifyEngine is an intelligent notification routing service that learns from use
   <tr>
     <td align="center" colspan="3">
       <img src="https://github.com/user-attachments/assets/57029626-49f5-4fa8-88ea-2a3534c949db" width="250">
-      <br /><strong>Henry Wang</strong>
+      <br /><strong>Henry Wong</strong>
       <br />AI/ML Advisor
     </td>
   </tr>
