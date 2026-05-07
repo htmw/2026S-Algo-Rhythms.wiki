@@ -31,6 +31,9 @@ NotifyEngine is an intelligent notification routing service that learns from use
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Rhythm.jpeg" width="250"><br /><strong>Rhythm Patel</strong><br />AI Engineer / Developer</td>
   </tr>
   <tr>
+    <td align="center" width="33%"><img src="
+<img width="800" height="800" alt="Professor Henry Wong" src="https://github.com/user-attachments/assets/8a476aa9-ee98-49b9-bd3a-0f79b86b4e15" />
+" width="250"><br /><strong>Henry Wang</strong><br />AI/ML Advisor</td>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Dhawal.jpg" width="250"><br /><strong>Dhawalshree Mengane</strong><br />Data Analyst / Developer</td>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Mohammed.jpg" width="250"><br /><strong>Mohammed Nazir Yusif</strong><br />Security Engineer / Project Manager</td>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/team/Krish.png" width="250"><br /><strong>Krish Dhorajiya</strong><br />AI Engineer / Tester</td>
