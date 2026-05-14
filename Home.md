@@ -6,16 +6,13 @@
   <img src="https://raw.githubusercontent.com/htmw/2026S-Algo-Rhythms/main/assets/images/branding/notify-engine-logo.jpg" alt="NotifyEngine Logo" width="200" />
   <h1>NotifyEngine</h1>
   <p><strong>ML-Powered Notification Delivery Service with Adaptive Channel Routing</strong></p>
-  <p>
-    <a href="https://notifyengine.io">Website</a>
-  </p>
 </div>
 
 ---
 
 # Project Description
 
-NotifyEngine is an intelligent notification routing service that learns from user behavior to automatically choose the best delivery channel (email, SMS, push, or in‑app) for every message. Designed for developers and product teams sending high‑volume notifications, it replaces static routing rules with an XGBoost ML model that adapts per‑user in real time.
+NotifyEngine is an intelligent notification routing service that learns from user behavior to automatically choose the best delivery channel (email, SMS, WebSocket, or webhook) for every message. Designed for developers and product teams sending high‑volume notifications, it replaces static routing rules with an XGBoost ML model that adapts per‑user in real time.
 
 [Project Description as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/Project_Description.pdf) | [Download Project Description as DOCX](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/Project_Description.docx)
 
@@ -101,11 +98,11 @@ NotifyEngine is an intelligent notification routing service that learns from use
                               ┌──────────────┘        └──────────────────┐
                               ▼                                          ▼
                      ┌───────────────────┐                    ┌─────────────────────┐
-                     │  ML Service       │                    │  Delivery Channels  │
-                     │  FastAPI + XGBoost│                    │  Email              │
-                     │  Epsilon-Greedy   │                    │  Push               │
-                     └───────────────────┘                    │  SMS                │
-                                                              │  In-App             │
+                     │  ML Service       │                    │  Delivery Channels  |
+                     │                   |                    |  Email              |
+                     │  FastAPI + XGBoost│                    │  SMS (mock)         │
+                     │  Epsilon-Greedy   │                    │  Websocket          │
+                     └───────────────────┘                    │  Webhook            │
                                                               └─────────────────────┘
 ```
 
@@ -115,10 +112,10 @@ NotifyEngine is an intelligent notification routing service that learns from use
 | **Worker** | Node.js, BullMQ, TypeScript | Feature extraction, ML routing, delivery execution |
 | **ML Service** | Python, FastAPI, XGBoost | Engagement prediction, epsilon-greedy exploration |
 | **Database** | PostgreSQL 16 | Multi-tenant storage with row-level security |
-| **Cache/Queue** | Redis + BullMQ | Async job processing, rate limiting, caching |
+| **Cache/Queue** | Redis 7 + BullMQ | Async job processing, rate limiting, dashboard event pub/sub |
 | **Dashboard** | React, Vite, Tailwind, shadcn/ui | Real-time analytics, routing intelligence, notification explorer |
 | **Real-time** | Socket.IO | In-app delivery channel + live dashboard updates |
-| **Observability** | Prometheus, Grafana, Pino | Metrics, dashboards, structured JSON logging |
+| **Observability** | Pino | Structured JSON logging |
 | **CI/CD** | Docker, GitHub Actions | Containerized deployment, automated testing, secret scanning |
 
 ***
@@ -128,7 +125,7 @@ NotifyEngine is an intelligent notification routing service that learns from use
 | Algorithm | Role | How It Works |
 |---|---|---|
 | **XGBoost** | Channel Prediction | Decision trees trained on delivery outcomes. Each tree corrects the previous tree's errors. Outputs per-channel engagement probability-highest wins. |
-| **Epsilon-Greedy** | Exploration Strategy | 90% exploit (use model's best prediction), 10% explore (try alternative channels). Prevents the model from getting stuck on old data. |
+| **Epsilon-Greedy** | Exploration Strategy | Configurable per tenant (default 10% explore). Exploit uses model's best prediction, explore tries alternative channels. Prevents the model from getting stuck on old data. |
 | **Circuit Breaker** | Reliability | Monitors provider failure rates in real-time. Opens on threshold -> reroutes to next-best channel -> auto-recovers utilizing a half-open test after cooldown. |
 
 ***
@@ -298,13 +295,13 @@ graph TB
 
     SYSTEM -->|"SMTP email delivery<br/>HTML + plain text"| EMAIL_PROV
     SYSTEM -->|"HTTP POST webhook<br/>HMAC-signed payload"| SMS_PROV
-    SYSTEM -.->|"WebSocket push<br/>Socket.IO real-time<br/>(Sprint 2)"| RECIPIENT
+    SYSTEM -.->|"WebSocket push<br/>Socket.IO real-time"| RECIPIENT
 
     EMAIL_PROV -->|"Email arrives<br/>in inbox"| RECIPIENT
     SMS_PROV -->|"SMS delivered<br/>to phone"| RECIPIENT
 
     RECIPIENT -.->|"Opens email<br/>(tracking pixel)"| SYSTEM
-    RECIPIENT -.->|"Acknowledges WebSocket<br/>(ws_ack event)<br/>(Sprint 2)"| SYSTEM
+    RECIPIENT -.->|"Acknowledges WebSocket<br/>(ws_ack event)"| SYSTEM
 
     style SYSTEM fill:#1a1a2e,stroke:#334155,color:#e0e0e0
     style DEV fill:#0f3460,stroke:#1e3a5f,color:#e0e0e0
@@ -343,11 +340,13 @@ sequenceDiagram
     Redis->>Worker: Job picked up
     Worker->>PG: SET tenant context (set_config)
     Worker->>PG: UPDATE status = 'processing'
-    Worker->>PG: SELECT channels<br/>WHERE is_enabled AND circuit_state = closed<br/>ORDER BY priority DESC
+    Worker->>PG: SELECT channels<br/>WHERE is_enabled<br/>ORDER BY priority DESC
+    Worker->>Worker: classifyContent (LLM)<br/>urgency, category, sentiment
+    Worker->>Worker: Filter channels via<br/>shouldAllowChannelProbe()
 
-    alt Sprint 1 - Static Routing
+    alt Static Routing
         Note over Worker: Try channels in priority order
-    else Sprint 2 - Adaptive Routing
+    else Adaptive Routing
         Worker->>Worker: Call ML Service /predict<br/>Epsilon-greedy channel selection
     end
 
@@ -355,7 +354,14 @@ sequenceDiagram
     Email-->>Worker: 250 OK
 
     Worker->>PG: INSERT delivery_attempt<br/>(status: success, duration_ms, tenant_id)
+
+    alt Recipient is simulation persona
+        Worker->>Worker: simulateEngagement (LLM)<br/>returns {engaged, reason}
+        Worker->>PG: UPDATE delivery_attempt<br/>engaged, engagement_reason
+    end
+
     Worker->>PG: UPDATE notification<br/>status = delivered, delivered_via = email
+    Worker->>Redis: PUBLISH dashboard:events
     Worker->>PG: RESET tenant context
 
     Note over Client,Email: Phase 3 - Status Check
@@ -372,6 +378,7 @@ sequenceDiagram
     Worker->>Redis: After max retries: move to DLQ
     Worker->>PG: UPDATE status = 'dlq'
 ```
+
 ### Worker Lifecycle Diagram
 ```mermaid
 flowchart LR
@@ -382,19 +389,19 @@ flowchart LR
         STEP1["1 - Pick job<br/>from BullMQ"]
         STEP2["2 - SET tenant context<br/>in Postgres"]
         STEP3["3 - Query channels<br/>from Postgres"]
-        STEP4["4 - Extract features<br/>14 per channel"]
+        STEP4["4 - Extract features<br/>19 per channel"]
         STEP5{"Routing mode?"}
         STEP6A["6a - Static fallback<br/>priority order"]
         STEP6B["6b - Call ML /predict<br/>epsilon-greedy"]
-        STEP7["7 - Deliver<br/>Email / WebSocket / Webhook"]
+        STEP7["7 - Deliver<br/>Email / SMS / WebSocket / Webhook"]
         STEP8["8 - INSERT delivery_attempt<br/>with feature_vector"]
         STEP9["9 - UPDATE notification status<br/>delivered / failed"]
         STEP10["10 - PUBLISH dashboard:events<br/>to Redis"]
         STEP11["11 - RESET tenant context<br/>release DB client"]
 
         STEP1 --> STEP2 --> STEP3 --> STEP4 --> STEP5
-        STEP5 -->|Sprint 2 adaptive| STEP6B
-        STEP5 -->|Sprint 1 static| STEP6A
+        STEP5 -->|Adaptive| STEP6B
+        STEP5 -->|Static| STEP6A
         STEP6A --> STEP7
         STEP6B --> STEP7
         STEP7 --> STEP8 --> STEP9 --> STEP10 --> STEP11
@@ -441,12 +448,10 @@ flowchart LR
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 ### Observability
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Pino](https://img.shields.io/badge/Pino_Logger-687634?style=for-the-badge&logoColor=white)
 
 ### Testing
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### DevOps & CI/CD
