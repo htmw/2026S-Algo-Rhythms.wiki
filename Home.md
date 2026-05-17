@@ -525,8 +525,8 @@ flowchart LR
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-3/Sprint-3-Burndown-Chart.pdf)
 ***
 ## Sprint Planning
-1. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
-2. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=JyItHEFeAZY)
+1. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/develop/Documents/Sprint-1/Sprint%201%20Planning.mp4)
+2. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=JyItHEFeAZY) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/develop/Documents/Sprint-2/Sprint%202%20Planning.mp4)
 3. [Watch Sprint 3 Planning Recording](https://www.youtube.com/watch?v=dJlBEzUAlFg) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/develop/Documents/Sprint-3/Sprint%203%20Planning.mp4)
 ***
 ## Retrospectives
