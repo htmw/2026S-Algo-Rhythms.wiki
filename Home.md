@@ -478,22 +478,22 @@ flowchart LR
 ***
 ## Presentations (Sprint Reviews)
 ### Sprint 0
- [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
-<br />1a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf)
-<br />1b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
+<br />1a. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
+<br />1b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf) |
+ [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
 ### Sprint 1
- [Watch Sprint 1 Presentation Video](https://youtu.be/v91gCXOvUg0) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.mp4)
-<br />2a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pdf)
-<br />2b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pptx)
+<br />2a. [Watch Sprint 1 Presentation Video](https://youtu.be/v91gCXOvUg0) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Presentation.mp4)
+<br />2b. [Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pptx) |
+ [Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-1/Sprint_1_NotifyEngine.pdf)
 <br />2c. [Prototype](https://github.com/htmw/2026S-Algo-Rhythms/tree/main/notifyengine)
 <br />2d. [Watch Sprint 1 Demo Video](https://youtu.be/ch7gy-WcUP8) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-1/NotifyEngine_Sprint1_Demo.mp4)
 <br />2e. [View all Sprint 1 Source Code](https://github.com/htmw/2026S-Algo-Rhythms/tree/d6ca64ed6ae914eb467650693bd8e653bbbbcddb)
 
 ### Sprint 2
- [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=V9Zw7Vz6aOE) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.mp4)
-<br />3a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Presentation.pdf)
-<br />3b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.pptx)
+<br />3a.[Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=V9Zw7Vz6aOE) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.mp4)
+<br />3b. [Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Presentation.pptx) |
+ [Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-2/Sprint-2-Presentation.pdf)
 <br />3c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=PA02l6Y6SrI) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-2/Sprint-2-Demo.mp4)
 <br />3d. [View all Sprint 2 Source Code](https://github.com/htmw/2026S-Algo-Rhythms/tree/32fc4e9305fda1bad0c970e255283e25e76cbc0d)
 
