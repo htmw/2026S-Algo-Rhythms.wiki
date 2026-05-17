@@ -476,9 +476,27 @@ flowchart LR
 ***
 # CS691 - Spring 2026 Deliverables
 ***
+## Application Manuals
+### User Manual
+  [View User Manual as PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Manual.pdf) | 
+  [Download User Manual as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/User-Manual)
+
+### Deployment Manual
+  [View Deployment Manual as PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Deployment-Manual.pdf) | 
+  [Download Deployment Manual as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Deployment-Manual.docx)
+
+### API Documentation
+  [View API Documentation as PDF]() | 
+  [Download API Documentation as Word Document]()
+
+### NotifyEngine Technical Paper
+  [View Technical Paper as PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Technical-Paper.pdf) | 
+  [Download D Technical Paper as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Technical-Paper.docx)
+
+
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-<br />1a. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
+<br />1a. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=PkGLVmWrO-s) |   [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.mp4)
 <br />1b. [Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2026S-Algo-Rhythms/blob/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pdf) |
  [Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Presentation.pptx)
 
