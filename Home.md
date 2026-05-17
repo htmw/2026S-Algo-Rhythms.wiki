@@ -527,7 +527,7 @@ flowchart LR
 ## Sprint Planning
 1. [Watch Sprint 1 Planning Recording](https://youtu.be/mc5oxSX0uAY?si=c62jI08V63TeXmqV)
 2. [Watch Sprint 2 Planning Recording](https://www.youtube.com/watch?v=JyItHEFeAZY)
-3. [Watch Sprint 3 Planning Recording](https://www.youtube.com/watch?v=dJlBEzUAlFg) [Click here to download mp4 File] (https://github.com/htmw/2026S-Algo-Rhythms/raw/develop/Documents/Sprint-3/Sprint%203%20Planning.mp4)
+3. [Watch Sprint 3 Planning Recording](https://www.youtube.com/watch?v=dJlBEzUAlFg)[Click here to download mp4 File] (https://github.com/htmw/2026S-Algo-Rhythms/raw/develop/Documents/Sprint-3/Sprint%203%20Planning.mp4)
 ***
 ## Retrospectives
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/Gf7MKz1m--s?si=fUHoVWnGt7qbSsKJ) | [Click here to download mp4 File](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Sprint-0/NotifyEngine_Sprint0_Retrospective.mp4)
