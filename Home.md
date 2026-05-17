@@ -485,13 +485,9 @@ flowchart LR
   [View Deployment Manual as PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Deployment-Manual.pdf) | 
   [Download Deployment Manual as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Deployment-Manual.docx)
 
-### API Documentation
-  [View API Documentation as PDF]() | 
-  [Download API Documentation as Word Document]()
-
 ### NotifyEngine Technical Paper
   [View Technical Paper as PDF](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Technical-Paper.pdf) | 
-  [Download D Technical Paper as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Technical-Paper.docx)
+  [Download Technical Paper as Word Document](https://github.com/htmw/2026S-Algo-Rhythms/raw/main/Documents/Technical-Paper.docx)
 
 
 ## Presentations (Sprint Reviews)
